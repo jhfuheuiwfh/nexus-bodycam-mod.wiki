@@ -77,7 +77,7 @@ missing TACZ jar in `libs/`.
 
 Include:
 
-1. Mod version (`1.4.2+1.20.1`) and jar SHA-256 if you built it yourself
+1. Mod version (`1.4.3+1.20.1`) and jar SHA-256 if you built it yourself
 2. Minecraft + Fabric Loader + Fabric API versions
 3. Full `logs/latest.log`
 4. Your GPU model and whether a shaderpack is active

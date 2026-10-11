@@ -18,7 +18,7 @@ safe default, so a hand-edited file can never crash the mod.
 | **Bobbing** | bobbing amount, frequency, roll lean |
 | **Weapon & View** | TACZ spring, weapon lowering, run sway, recoil, view smooth |
 | **Camera** | chest camera on/off, height, pitch, wide-FOV multiplier |
-| **Post-FX** | fisheye K1/K2, vignette, chromatic aberration, lens dirt, film grain |
+| **Post-FX** | fisheye K1/K2, vignette, **vignette blur**, chromatic aberration, lens dirt, film grain |
 | **Water** | wave height/speed/frequency, caustics, refraction, underwater fog & tint |
 | **Compatibility** | sync with shader, disable vanilla bobbing |
 

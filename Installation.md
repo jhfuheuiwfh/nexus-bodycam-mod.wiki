@@ -41,7 +41,7 @@ Typical locations:
 ### 3. Add the mods
 Put these files in `mods`:
 
-1. `NEXUS-bodycam-1.4.2+1.20.1.jar` ← **this mod**
+1. `NEXUS-bodycam-1.4.3+1.20.1.jar` ← **this mod**
 2. `fabric-api-…jar` ← [Modrinth](https://modrinth.com/mod/fabric-api)
 3. *(optional)* `modmenu-…jar` ← [Modrinth](https://modrinth.com/mod/modmenu)
 4. *(optional)* `tacz-…jar` ← [Modrinth](https://modrinth.com/mod/tacz)

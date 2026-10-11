@@ -3,7 +3,7 @@
 **Turn Minecraft into a first-person bodycam experience** — chest camera, breathing
 you can hear, lens effects and full weapon realism.
 
-`Minecraft 1.20.1` · `Fabric` · `Client-side only` · `v1.4.2+1.20.1` · `License: GPL-3.0`
+`Minecraft 1.20.1` · `Fabric` · `Client-side only` · `v1.4.3+1.20.1` · `License: GPL-3.0`
 
 ---
 
@@ -22,7 +22,7 @@ you can hear, lens effects and full weapon realism.
 
 1. Install **[Fabric Loader](https://fabricmc.net/use/installer/)** for Minecraft **1.20.1**.
 2. Add **[Fabric API](https://modrinth.com/mod/fabric-api)** to your `mods` folder.
-3. Drop `NEXUS-bodycam-1.4.2+1.20.1.jar` into the same `mods` folder.
+3. Drop `NEXUS-bodycam-1.4.3+1.20.1.jar` into the same `mods` folder.
 4. Launch the game → **Mods → NEXUS Bodycam → Settings** (needs [Mod Menu](https://modrinth.com/mod/modmenu)).
 
 Optional but recommended: **[TACZ](https://modrinth.com/mod/tacz)** for weapon realism
